@@ -81,7 +81,7 @@ angular.module('rupert-demo', [
 
 You see the form uses a service.
 
-#### `./src/client/hello/service.js`
+#### `./src/client/hello/service.coffee`
 
 ``` coffee
 angular.module('rupert-demo.hello.service', [
