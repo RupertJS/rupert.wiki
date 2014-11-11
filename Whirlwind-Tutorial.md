@@ -104,7 +104,7 @@ That service has some logic, that we should test.
 ```coffee
 describe 'Hello Service', ->
   beforeEach ->
-    module 'rupert-demo.hello.service', 'rupert-demo.hello.service.mock'
+    module 'rupert-demo.hello.service'
 
   beforeEach inject ($httpBackend)->
     $httpBackend
@@ -238,7 +238,7 @@ Feature: A Friendly Hello
 
 There are some custom steps in that task list.
 
-#### `./src/features/steps/hello.coffee
+#### `./src/features/steps/hello.coffee`
 
 ```coffee
 mappings = require '../mappings'
@@ -270,7 +270,7 @@ steps = ->
 module.exports = require('rupert-grunt/steps')(steps, {protractor: yes})
 ```
 
-This uses the [selenium mappings model][map_model] for creating tests that use a ubiquitous language.
+This uses the [selenium mappings model][mapmodel] for creating tests that use a ubiquitous language.
 
 #### `./src/features/mappings.coffee`
 
