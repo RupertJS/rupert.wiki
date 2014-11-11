@@ -1,6 +1,6 @@
 After reading the [project layout documentation][layout], you probably want a full example. Or you want a full example first, and might get around to reading those docs later.
 
-[layout]: https://github.com/DavidSouther/rupert/wiki/Project-Layout
+[layout]: https://github.com/RupertJS/rupert/wiki/Project-Layout
 
 This "tutorial" goes through the steps in creating as simple an app as possible, while showing all the features of Rupert. It is Hello, World, with a small twist - each username will only be greeted a single time! (If you're impatient, all the code is at https://github.com/DavidSouther/rupert-demo-app)
 
