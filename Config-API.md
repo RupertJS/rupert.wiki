@@ -26,7 +26,7 @@ docs][stas].
 
 Required. The root directory for `stassets` client files, relative to
 `global.root` specified in the root js file. If an array, specifies the root
-directories for a cascading file system.
+directories for a [cascading file system](https://github.com/RupertJS/stassets#cascading-file-system).
 
 #### `stassets.vendors`
 
@@ -37,6 +37,18 @@ Optional. Additional vendor root directories and files. [Cookbook: Adding Vendor
 Optional. Array of glob paths. Any file matching that glob will be loaded and
 called as a function taking `app`, a reference to the application server, and
 `config`, a reference to this configuration object.
+
+### `log`
+
+Optional. Settings for the logger.
+
+#### `level`
+
+String. Suppress warnings below this level. Default `'http'`. Defined levels, from lowest to highest, are `silly`, `data`, `debug`, `verbose`, `http`, `info`, `warn`, `error`, `silent`. Override with `LOG_LEVEL` in the environment.
+
+#### `format`
+
+String. Format string for HTTP messages, via [morgan](https://github.com/expressjs/morgan#predefined-formats). Default `'tiny'`. Override with `LOG_FORMAT` in the environment.
 
 ### `tls`
 
