@@ -20,22 +20,17 @@ Optional. A configuration for the underlying `stassets` compiler. If `false`,
 completely disables `stassets`. For more information, see the [`stassets`
 docs][stas].
 
+[stas]: https://github.com/RupertJS/stassets#configuration
+
 #### `stassets.root`
 
 Required. The root directory for `stassets` client files, relative to
 `global.root` specified in the root js file. If an array, specifies the root
 directories for a cascading file system.
 
-#### `stassets.framework`
-
-Optional. One of `"none"`, `"ionic"`, or `"bootstrap"`. `"none"` loads vanilla
-Angular. `"ionic"` loads Angular with Ionic styles, components, and themes.
-`"bootstrap"` does the same. *In fact, this preconfigures the `vendors` key.*
-Defaults to `"ionic"`.
-
 #### `stassets.vendors`
 
-Optional. Additional vendor root directories and files.
+Optional. Additional vendor root directories and files. [Cookbook: Adding Vendors](https://github.com/RupertJS/rupert/wiki/Cookbook:-Add-Vendor-Libraries)
 
 ### `routing`
 
@@ -61,3 +56,7 @@ Optional. Path to server private key. Defaults to
 
 Optional. Path to server public certificate. Defaults to
 `"#{global.root}/env/server.crt"`.
+
+#### TLS Autogeneration
+
+If `tls` is true, but either `key` or `cert` (or both) are missing, Rupert will dynamically generate an unsigned, 24 hour certificate for testing.
