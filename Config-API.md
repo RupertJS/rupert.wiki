@@ -38,6 +38,10 @@ Optional. Array of glob paths. Any file matching that glob will be loaded and
 called as a function taking `app`, a reference to the application server, and
 `config`, a reference to this configuration object.
 
+### `static`
+
+Optional. Object of virtual to logical folder paths. Requests to folders starting in a key path will be served statically from the logical path. EG, with images at `src/assets/img`, a request for `img/icons/menu.svg` would need a configuration like `"static": { "img": "src/assets/img" }`.
+
 ### `log`
 
 Optional. Settings for the logger.
