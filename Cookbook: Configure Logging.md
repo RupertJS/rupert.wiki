@@ -12,7 +12,7 @@ To change the log level for a single run, set the environment variable `LOG_LEVE
 
 ## Change HTTP Log Format
 
-Rupert logs http requests at the `'http'` level using [morgan][morgan]. Change the output format using `log.level` in the Rupert config object, or for a single run with the `LOG_FORMAT` environment variable. Default value is `'tiny'`, and valid are any [morgan formats][morgan_format]. At this time, it is not possible to define new morgan types for Rupert.
+Rupert logs http requests at the `'http'` level using [morgan][morgan]. Change the output format using `log.level` in the Rupert config object, or for a single run with the `LOG_FORMAT` environment variable. Default value is `'tiny'`, and valid are any [morgan formats][morgan_format]. At this time, it is not possible to define new morgan tokens for Rupert.
 
 [morgan]: https://github.com/expressjs/morgan
 [morgan_format]: https://github.com/expressjs/morgan#predefined-formats
