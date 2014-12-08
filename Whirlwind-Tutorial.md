@@ -8,7 +8,7 @@ This "tutorial" goes through the steps in creating as simple an app as possible,
 
 Rupert recommends your client side code be broken into modules for each component, in their own folders. The form will be a custom directive, a small service caching API calls, and a template. Let's build the template first.
 
-#### `./src/client/hello/template.jade`
+#### `./src/client/hello/hello-template.jade`
 
 ```jade
 form(
@@ -34,7 +34,7 @@ form(
 
 This template gets loaded as a directive.
 
-#### `./src/client/hello/directive.coffee`
+#### `./src/client/hello/hello-directive.coffee`
 
 ```coffee
 angular.module('rupert-demo.hello', [
@@ -81,7 +81,7 @@ angular.module('rupert-demo', [
 
 You see the form uses a service.
 
-#### `./src/client/hello/service.coffee`
+#### `./src/client/hello/hello-service.coffee`
 
 ``` coffee
 angular.module('rupert-demo.hello.service', [
@@ -99,7 +99,7 @@ angular.module('rupert-demo.hello.service', [
 
 That service has some logic, that we should test.
 
-#### `./src/client/hello/service.test.coffee`
+#### `./src/client/hello/hello-service_test.coffee`
 
 ```coffee
 describe 'Hello Service', ->
