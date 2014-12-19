@@ -40,7 +40,7 @@ called as a function taking `app`, a reference to the application server, and
 
 ### `static`
 
-Optional. Object of virtual to logical folder paths. Requests to folders starting in a key path will be served statically from the logical path. EG, with images at `src/assets/img`, a request for `img/icons/menu.svg` would need a configuration like `"static": { "img": "src/assets/img" }`.
+Optional. Object of virtual to logical folder paths. Requests to folders starting in a key path will be served statically from the logical path. EG, with images at `src/client/assets/img/`, a request for `img/nav/logo.png` would need a configuration like: `"static": { "img": "./src/client/assets/img/" }`
 
 ### `log`
 
