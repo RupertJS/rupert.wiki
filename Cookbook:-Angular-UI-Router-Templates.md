@@ -47,4 +47,6 @@ Regardless of markup type (e.x.: Jade or HTML), templates are stored in Angular'
         });
     ```
 
-...and route `/#/some-state` should show text 'bar' in a large font. Note that this is a trivial example and routes should be broken out into a single routes.js or individual route files for production code.
+...and route `/#/some-state` should show text 'bar' in a large font. 
+
+Note that this is a trivial example and route declarations/controllers should be broken out into their respective individual files for production.
