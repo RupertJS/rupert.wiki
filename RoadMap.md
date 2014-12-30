@@ -38,7 +38,7 @@
     * [ ] pass variables to Jade, Less, Stylus
   * [ ] On Request
   * [ ] Multi-Arm Bandit
-* [ ] Minification
+* [ ] [Minification](https://github.com/RupertJS/stassets/issues/23) MatthewVita
 
 ## [Rupert Grunt](https://github.com/RupertJS/rupert-grunt/issues)
 * [ ] run rename
