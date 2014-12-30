@@ -18,6 +18,7 @@
 * [ ] Hapi?
 * [ ] Data Storage
   * [ ] Mongo/Mongoose
+  * [ ] MySQL/MariaDB
   * [ ] Postgres
   * [ ] SQLite
   * [ ] KNex
