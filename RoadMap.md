@@ -1,4 +1,4 @@
-*This is a notepad. It should change often, with the issues being the canonical source of work to be done. Project links are to the issues page. Add a new issue, put the link next to it here, and mark the checkbox when closed.*
+*This is a notepad. It should change often, with the issues being the canonical source of work to be done. Project links are to the issues page. To contribute, create a new issue and link it to an item here. To avoid redundancy, place your username to the right of said item and mark the checkbox when your work has been merged.*
 
 ## [rupert](https://github.com/RupertJS/rupert/issues)
 * [ ] Config Data Object
