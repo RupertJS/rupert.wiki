@@ -2,6 +2,7 @@
 
 ## [rupert](https://github.com/RupertJS/rupert/issues)
 * [ ] Config Data Object
+* [ ] Expose Stasset Watchers
 * [ ] Configurations
   * [ ] Firebase
   * [ ] AngularFire (Includes Firebase)
