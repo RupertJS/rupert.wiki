@@ -2,7 +2,7 @@
 
 ## [rupert](https://github.com/RupertJS/rupert/issues)
 * [ ] Config Data Object
-* [ ] Expose Stasset Watchers
+* [X] [Expose Stasset Watchers](https://github.com/RupertJS/rupert/pull/16) @davidsouther
 * [ ] Configurations
   * [ ] Firebase
   * [ ] AngularFire (Includes Firebase)
@@ -31,9 +31,9 @@
   * https://codeascraft.com/2014/12/11/make-performance-part-of-your-workflow/
 
 ## [stassets](https://github.com/RupertJS/stassets/issues)
-* [ ] Handle multiple temlpates in same directory
+* [X] [Handle multiple templates in same directory](https://github.com/RupertJS/stassets/pull/27) @davidsouther
 * [ ] Dynamic Static Assets
-  * [ ] On Save https://github.com/RupertJS/stassets/issues/9
+  * [ ] [On Save](https://github.com/RupertJS/stassets/issues/9) @davidsouther
     * [ ] properties.json (Part of scripts?)
     * [ ] pass variables to Jade, Less, Stylus
   * [ ] On Request
