@@ -42,7 +42,7 @@
 
 ## [Rupert Grunt](https://github.com/RupertJS/rupert-grunt/issues)
 * [ ] run rename
-  * sed -i .bak -e "s/rupert-app/$NAME/g" **/*.* ; rm **/*.bak
+  * `sed -i .bak -e "s/rupert-app/$NAME/g" **/*.* ; rm **/*.bak`
 * [ ] https://github.com/lucalanca/angular-architecture-graph ?
 * [ ] dgeni / splitdoc ?
 
