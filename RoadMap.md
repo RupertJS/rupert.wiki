@@ -2,6 +2,11 @@
 
 ## [rupert](https://github.com/RupertJS/rupert/issues)
 * [ ] Config Data Object
+  * [X] Find Key
+  * [X] Set Key
+  * [X] Append Key
+  * [X] Map Over Key
+  * [ ] Use Everywhere
 * [X] [Expose Stasset Watchers](https://github.com/RupertJS/rupert/pull/16) @davidsouther
 * [ ] Configurations
   * [ ] Firebase
