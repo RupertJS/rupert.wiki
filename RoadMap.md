@@ -43,13 +43,14 @@
     * [ ] pass variables to Jade, Less, Stylus
   * [ ] On Request
   * [ ] Multi-Arm Bandit
-* [ ] [Minification](https://github.com/RupertJS/stassets/issues/23) MatthewVita
+* [ ] [Minification](https://github.com/RupertJS/stassets/issues/23) @MatthewVita
 
 ## [Rupert Grunt](https://github.com/RupertJS/rupert-grunt/issues)
 * [ ] run rename
   * `sed -i .bak -e "s/rupert-app/$NAME/g" **/*.* ; rm **/*.bak`
 * [ ] https://github.com/lucalanca/angular-architecture-graph ?
 * [ ] dgeni / splitdoc ?
+* [ ] [Convert Base Project Example from Angular to Vanilla](https://github.com/RupertJS/rupert-grunt/issues/3) @MatthewVita
 
 
 ## Rupert Mongoose (No project yet)
