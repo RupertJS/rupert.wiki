@@ -50,7 +50,7 @@
   * `sed -i .bak -e "s/rupert-app/$NAME/g" **/*.* ; rm **/*.bak`
 * [ ] https://github.com/lucalanca/angular-architecture-graph ?
 * [ ] dgeni / splitdoc ?
-* [ ] [Convert Base Project Example from Angular to Vanilla](https://github.com/RupertJS/rupert-grunt/issues/3) @MatthewVita
+* [X] [Convert Base Project Example from Angular to Vanilla](https://github.com/RupertJS/rupert-grunt/issues/3) @MatthewVita
 
 
 ## Rupert Mongoose (No project yet)
