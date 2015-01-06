@@ -48,9 +48,10 @@
 ## [Rupert Grunt](https://github.com/RupertJS/rupert-grunt/issues)
 * [ ] run rename
   * `sed -i .bak -e "s/rupert-app/$NAME/g" **/*.* ; rm **/*.bak`
+* [ ] [Vanilla Example](https://github.com/RupertJS/rupert-grunt/issues/3) @DavidSouther, @MatthewVita
 * [ ] https://github.com/lucalanca/angular-architecture-graph ?
 * [ ] dgeni / splitdoc ?
-* [X] [Convert Base Project Example from Angular to Vanilla](https://github.com/RupertJS/rupert-grunt/issues/3) @MatthewVita
+* [ ] [Convert Base Project Example from Angular to Vanilla](https://github.com/RupertJS/rupert-grunt/issues/3) @MatthewVita
 
 
 ## Rupert Mongoose (No project yet)
