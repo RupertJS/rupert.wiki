@@ -20,7 +20,6 @@
   * [ ] Americano
   * [ ] JEFRi
   * [ ] JEFRi-angular (Service, directives, filters)
-* [ ] Hapi?
 * [ ] Data Storage
   * [ ] Mongo/Mongoose
   * [ ] MySQL/MariaDB
@@ -37,19 +36,21 @@
 
 ## [stassets](https://github.com/RupertJS/stassets/issues)
 * [X] [Handle multiple templates in same directory](https://github.com/RupertJS/stassets/pull/27) @davidsouther
+* [ ] [Minification](https://github.com/RupertJS/stassets/issues/23) @MatthewVita
+
 * [ ] Dynamic Static Assets
   * [ ] [On Save](https://github.com/RupertJS/stassets/issues/9) @davidsouther
     * [ ] properties.json (Part of scripts?)
     * [ ] pass variables to Jade, Less, Stylus
   * [ ] On Request
   * [ ] Multi-Arm Bandit
-* [ ] [Minification](https://github.com/RupertJS/stassets/issues/23) @MatthewVita
 
 ## [Rupert Grunt](https://github.com/RupertJS/rupert-grunt/issues)
 * [ ] [Convert Base Project Example from Angular to Vanilla](https://github.com/RupertJS/rupert-grunt/issues/3) @MatthewVita
   * [ ] (angular) run rename
     * `sed -i .bak -e "s/rupert-app/$NAME/g" **/*.* ; rm **/*.bak`
 * [ ] [Vanilla Example](https://github.com/RupertJS/rupert-grunt/issues/3) @DavidSouther, @MatthewVita
+
 * [ ] https://github.com/lucalanca/angular-architecture-graph ?
 * [ ] dgeni / splitdoc ?
 
