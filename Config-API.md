@@ -32,6 +32,18 @@ directories for a [cascading file system](https://github.com/RupertJS/stassets#c
 
 Optional. Additional vendor root directories and files. [Cookbook: Adding Vendors](https://github.com/RupertJS/rupert/wiki/Cookbook:-Add-Vendor-Libraries)
 
+#### `stassets.scripts`
+
+Additional configuration for stassets scripts files.
+
+##### `stassets.scripts.types`
+
+An array to fill part of the script lookup glob. Every string in the `types` array is put in a glob like `./src/client/**/*<type>.{js,coffee}` where `./src/client` is the prefix from above, `<type>` is the string from this array, and `{js,coffee}` come from the list of available script renderers.
+
+##### `stassets.scripts.compress`
+
+Boolean, default false. Apply a minification step to the finished `application.js` content.
+
 ### `routing`
 
 Optional. Array of glob paths. Any file matching that glob will be loaded and
