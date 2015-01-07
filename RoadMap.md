@@ -34,6 +34,7 @@
   * [ ] Amazon integration - rupert-cashier-amazon
 * [ ] Performance
   * https://codeascraft.com/2014/12/11/make-performance-part-of-your-workflow/
+* Contribution Guidelines & How To Create a `rupert-config-` + example project.
 
 ## [stassets](https://github.com/RupertJS/stassets/issues)
 * [X] [Handle multiple templates in same directory](https://github.com/RupertJS/stassets/pull/27) @davidsouther
