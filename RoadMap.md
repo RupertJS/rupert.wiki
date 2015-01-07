@@ -1,7 +1,7 @@
 *This is a notepad. It should change often, with the issues being the canonical source of work to be done. Project links are to the issues page. To contribute, create a new issue and link it to an item here. To avoid redundancy, place your @username to the right of said item and mark the checkbox when your work has been merged.*
 
 ## [rupert](https://github.com/RupertJS/rupert/issues)
-* [ ] (Config Data Object)[https://github.com/RupertJS/rupert/issues/19]
+* [ ] [Config Data Object](https://github.com/RupertJS/rupert/issues/19)
   * [X] Find Key
   * [X] Set Key
   * [X] Append Key
