@@ -1,10 +1,10 @@
 *This is a notepad. It should change often, with the issues being the canonical source of work to be done. Project links are to the issues page. To contribute, create a new issue and link it to an item here. To avoid redundancy, place your @username to the right of said item and mark the checkbox when your work has been merged.*
 
 Alpha Shortlist
-* [x][Config Object](https://github.com/RupertJS/rupert/pull/20)
-* [x][Doc all configs](https://github.com/RupertJS/rupert/wiki/Config-API)
-* Rename `rupert-config-` to `rupert-plugin-`
-* [Making a `rupert-plugin-` guide](https://github.com/RupertJS/rupert/wiki/Cookbook:-Creating-a-Rupert-Plugin)
+* [x] [Config Object](https://github.com/RupertJS/rupert/pull/20)
+* [x] [Doc all configs](https://github.com/RupertJS/rupert/wiki/Config-API)
+* [ ] Rename `rupert-config-` to `rupert-plugin-`
+* [ ] [Making a `rupert-plugin-` guide](https://github.com/RupertJS/rupert/wiki/Cookbook:-Creating-a-Rupert-Plugin)
 * [X] Bare, Vanilla, Angular base packages in rupert-grunt
 
 ## [rupert](https://github.com/RupertJS/rupert/issues)
