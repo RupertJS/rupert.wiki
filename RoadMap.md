@@ -14,7 +14,7 @@ Alpha Shortlist
   * [X] Append Key
   * [X] Map Over Key
   * [X] Pass Gruntfile configs to `rupert-config-`
-  * [ ] Use Everywhere
+  * [X] Use Everywhere
 * [X] [Expose Stasset Watchers](https://github.com/RupertJS/rupert/pull/16) @davidsouther
 * [ ] Configurations
   * [ ] Firebase
