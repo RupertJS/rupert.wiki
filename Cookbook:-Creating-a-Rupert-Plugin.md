@@ -8,7 +8,7 @@ Rupert finds plugins by looking for npm dependencies with `rupert-plugin-` as a 
 
 This pattern will cover most third party integrations. Add the local dependencies folder (node_modules) to the vendors prefix. Add each file as needed in the vendors arrays.
 
-```
+```javascript
 module.exports = function(config){
   // Use `config.find` to set or update properties
   // Use `config.prepend` and `config.append` to extend lookup arrays
@@ -40,7 +40,7 @@ module.exports = function(config){
 
 When additional configuration settings are needed for the Testing environment, a Rupert plugin can additionally export a `Gruntfile` function. It will get passed the Grunt configuration (with `grunt-recurse` available, so assign to grunt.Config), as well as the rupert-grunt configuration to override and augment any Rupert Grunt details.
 
-```
+```javascript
 module.exports.Gruntfile = function(grunt, config){
 
 };
