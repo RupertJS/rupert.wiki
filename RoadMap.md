@@ -1,21 +1,7 @@
 *This is a notepad. It should change often, with the issues being the canonical source of work to be done. Project links are to the issues page. To contribute, create a new issue and link it to an item here. To avoid redundancy, place your @username to the right of said item and mark the checkbox when your work has been merged.*
 
-Alpha Shortlist
-* [x] [Config Object](https://github.com/RupertJS/rupert/pull/20)
-* [x] [Doc all configs](https://github.com/RupertJS/rupert/wiki/Config-API)
-* [ ] Rename `rupert-config-` to `rupert-plugin-`
-* [ ] [Making a `rupert-plugin-` guide](https://github.com/RupertJS/rupert/wiki/Cookbook:-Creating-a-Rupert-Plugin)
-* [X] Bare, Vanilla, Angular base packages in rupert-grunt
 
 ## [rupert](https://github.com/RupertJS/rupert/issues)
-* [ ] [Config Data Object](https://github.com/RupertJS/rupert/issues/19)
-  * [X] Find Key
-  * [X] Set Key
-  * [X] Append Key
-  * [X] Map Over Key
-  * [X] Pass Gruntfile configs to `rupert-config-`
-  * [X] Use Everywhere
-* [X] [Expose Stasset Watchers](https://github.com/RupertJS/rupert/pull/16) @davidsouther
 * [ ] Configurations
   * [ ] Firebase
   * [ ] AngularFire (Includes Firebase)
@@ -28,6 +14,7 @@ Alpha Shortlist
   * [ ] Americano
   * [ ] JEFRi
   * [ ] JEFRi-angular (Service, directives, filters)
+  * [ ] 6to5
 * [ ] Data Storage
   * [ ] Mongo/Mongoose
   * [ ] MySQL/MariaDB
@@ -41,10 +28,9 @@ Alpha Shortlist
   * [ ] Amazon integration - rupert-cashier-amazon
 * [ ] Performance
   * https://codeascraft.com/2014/12/11/make-performance-part-of-your-workflow/
-* Contribution Guidelines & How To Create a `rupert-config-` + example project.
+  * [ ] Add `look`
 
 ## [stassets](https://github.com/RupertJS/stassets/issues)
-* [X] [Handle multiple templates in same directory](https://github.com/RupertJS/stassets/pull/27) @davidsouther
 * [ ] [Minification](https://github.com/RupertJS/stassets/issues/23) @MatthewVita
 
 * [ ] Dynamic Static Assets
@@ -55,12 +41,8 @@ Alpha Shortlist
   * [ ] Multi-Arm Bandit
 
 ## [Rupert Grunt](https://github.com/RupertJS/rupert-grunt/issues)
-* [ ] [Convert Base Project Example from Angular to Vanilla](https://github.com/RupertJS/rupert-grunt/issues/3) @MatthewVita
-* [ ] [Vanilla Example](https://github.com/RupertJS/rupert-grunt/issues/3) @DavidSouther, @MatthewVita
-
 * [ ] https://github.com/lucalanca/angular-architecture-graph ?
 * [ ] dgeni / splitdoc ?
-
 
 ## Rupert Mongoose (No project yet)
 * [ ] Mongo
