@@ -62,3 +62,20 @@ Prefix with `rupert-plugin-`, publish to NPM, and please be a good citizen :) If
 
 
 # Testing a Rupert Plugin
+
+# Advanced
+
+## Adding a renderer
+
+Rupert and Stassets can be extended by adding additional file types for js, css, and html transpilation. Stassets' constructor types for `Script`, `Template`, and `Style` have static `renderers` objects. Any key on the `renderers` will be used as a file extension, and when files of that type update Stassets will pass the raw file content (in utf-8) and the relative file path to the renderer function. The return value of the function should resolve (either a promise that resolve, or be the value) of an object with properties `content`, `sourceMap`, and `path`. `content` should be the utf-8 transpiled JS, CSS, or HTML; `sourceMap` should be a Javascript Source Map object (version 3), and `path` should be the passed `path` value as a nonce. 
+
+```javascript
+ScriptWatcher = require('rupert').Stassets.constructors.Script;
+
+Script.renderers['es6'] = function(code, path){
+    // Do something to render `code` into `content`, while generating `sourceMap`.
+
+    return Q.when({content, sourceMap, path});
+};
+
+```
