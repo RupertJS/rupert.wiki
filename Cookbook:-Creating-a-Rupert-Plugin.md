@@ -31,7 +31,7 @@ module.exports = function(config){
   // Load Bootstrap css after other vendors.
   config.append('stassets.vendors.css', [
     'bootstrap/dist/css/bootstrap.css',
-    'bootstrap/dist/css/bootstrap-theme.css',
+    'bootstrap/dist/css/bootstrap-theme.css'
   ]);
 };
 ```
