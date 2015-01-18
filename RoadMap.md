@@ -7,7 +7,7 @@
   * [ ] AngularFire (Includes Firebase)
   * [ ] ngannotate (part of rupert-config-angular)
   * [ ] React
-  * [ ] Knockout
+  * [ ] Knockout @MatthewVita
   * [ ] Polymer
   * [ ] jQuery, Underscore, Backbone, Marionette
   * [ ] Ember
