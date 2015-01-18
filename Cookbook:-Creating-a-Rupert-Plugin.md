@@ -60,7 +60,7 @@ Place `[file-path]: true` in the plugin dependencies hash. `true` is sufficient 
 
 Prefix with `rupert-plugin-`, publish to NPM, and please be a good citizen :) If this is a one-off module you don't intend to maintain, please notify a RupertJS team member and add at least one as a collaborator on the project. Consider asking the RupertJS team to move the plugin into the Rupert organization. If you intend to continue to maintain the package, consider adding `davidsoutherci` as an owner on the NPM registry, so that if you are unavailable to fix a critical issue the RupertJS CI server can push hotfixes when you're just getting on a plane for your honeymoon (this has actually happened).
 
-To include the custom plugin, follow the steps [here](https://github.com/RupertJS/rupert#getting-started), making sure step #3 is satisfied. If the plugin is published, you can ```npm install --save rupert-plugin-custom-plugin```. If the plugin is not publish but is an NPM module, you can ```npm install --save /path/to/rupert-plugin-custom-plugin```.
+Follow the steps [here](https://github.com/RupertJS/rupert#getting-started) to include the custom plugin, making sure step #3 is satisfied. If the plugin is published, you can ```npm install --save rupert-plugin-custom-plugin```. If the plugin is not published but is an NPM module, you can ```npm install --save /path/to/rupert-plugin-custom-plugin```.
 
 # Testing a Rupert Plugin
 
