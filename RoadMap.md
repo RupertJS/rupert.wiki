@@ -16,6 +16,7 @@
   * [ ] JEFRi-angular (Service, directives, filters)
   * [ ] 6to5
 * [ ] Data Storage
+  * [ ] [rest-json](https://www.npmjs.com/package/json-server)
   * [ ] Mongo/Mongoose
   * [ ] MySQL/MariaDB
   * [ ] Postgres
