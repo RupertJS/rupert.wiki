@@ -14,7 +14,7 @@
   * [ ] Americano
   * [ ] JEFRi
   * [ ] JEFRi-angular (Service, directives, filters)
-  * [ ] 6to5
+  * [ ] 6to5 (@joesepi)
 * [ ] Data Storage
   * [ ] [rest-json](https://www.npmjs.com/package/json-server)
   * [ ] Mongo/Mongoose
