@@ -1,4 +1,4 @@
-With no additional configuration, Rupert understands a front-edge architecture with a node API server and AngularJS browser application. AngularJS and Node share a strength in their module systems.Rupert emphasises that modularity, expecting projects to be layed out in a component-oriented folder structure. For each side of the application, Rupert looks inside your folder structure for component names, and compiles pieces of the components based on their file names.
+With no additional configuration, Rupert understands a front-edge architecture with a node API server and AngularJS browser application. AngularJS and Node share a strength in their module systems. Rupert emphasises that modularity, expecting projects to be layed out in a component-oriented folder structure. For each side of the application, Rupert looks inside your folder structure for component names, and compiles pieces of the components based on their file names.
 
 ### Client
 
