@@ -19,5 +19,5 @@ Regardless of markup type (e.x.: Jade or HTML), templates are persisted in Ruper
 - Templates must have a known extension in the Template Renderer (Default HTML & Jade, must transpile to HTML, new renderers may be added).
 - Templates may have an arbitrary prefix, separated with a - eg <component>-template.<ext>.
 - The generated fragment name is The path within the client source folder, as determined by [AssetWatcher::pathpart](https://github.com/RupertJS/stassets/blob/master/lib/Watchers/Asset/Watcher.coffee#L70-L71)
-- Except the suffix template.<ext>, and either the preceding - or / are dropped.
+- Except the suffix `template.<extension>` and either the preceding `-` or `/` are dropped.
 - If the template file prefix matches the parent directory name, the prefix gets dropped.
